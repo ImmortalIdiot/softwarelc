@@ -8,4 +8,6 @@ class BookingValidator {
         if (cancelled || started) return false
         return spotsLeft > 0
     }
+
+    fun hasWaitlist(spotsLeft: Int): Boolean = spotsLeft == 0
 }
