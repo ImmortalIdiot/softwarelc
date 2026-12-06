@@ -5,3 +5,4 @@
 - `BookingValidator` — можно ли записаться на занятие.
 - Unit-тесты на Kotlin.
 - CI: GitHub Actions (`unit_tests` + `quality_gate`, 100% покрытие строк `BookingValidator.kt`).
+- Quality Gate проверяет только класс `club.fitness.booking.BookingValidator`.
