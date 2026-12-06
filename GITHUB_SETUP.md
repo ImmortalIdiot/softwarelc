@@ -1,11 +1,11 @@
 # ПЗ «Ворота качества» на GitHub
 
-Репозиторий: https://github.com/ImmortalIdiot/fitness-club-booking (укажите свой URL, если другой)
+Репозиторий: https://github.com/ImmortalIdiot/softwarelc
 
 Демо-код: `src/main/kotlin/club/fitness/booking/BookingValidator.kt`
 
 ```bash
-git remote add origin https://github.com/ImmortalIdiot/fitness-club-booking.git
+# origin уже настроен на git@github.com:ImmortalIdiot/softwarelc.git
 git push -u origin main
 git push origin demo/mr1-quality-pass demo/mr2-quality-fail
 ```
